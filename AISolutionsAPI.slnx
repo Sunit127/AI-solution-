@@ -1,0 +1,25 @@
+<Solution>
+  <Folder Name="/Data/">
+    <File Path="DatabaseHelper.cs" />
+  </Folder>
+  <Folder Name="/Models/">
+    <File Path="AdminUser.cs" />
+    <File Path="EventRegistration.cs" />
+    <File Path="Inquiry.cs" />
+    <File Path="NewsletterSubscriber.cs" />
+  </Folder>
+  <Folder Name="/Models/DTOs/">
+    <File Path="ApiResponse.cs" />
+    <File Path="LoginRequest.cs" />
+    <File Path="LoginResponse.cs" />
+    <File Path="SatisfactionRequest.cs" />
+    <File Path="UpdateStatusRequest.cs" />
+  </Folder>
+  <Folder Name="/Services/">
+    <File Path="AuthService.cs" />
+    <File Path="EventService.cs" />
+    <File Path="InquiryService.cs" />
+    <File Path="NewsletterService.cs" />
+  </Folder>
+  <Project Path="AISolutionsAPI.csproj" />
+</Solution>
